@@ -1,0 +1,5 @@
+# Static HTML site served straight from the repository root.
+[build]
+  base = "."
+  publish = "."
+  command = "echo 'Static site - no build step required'"
